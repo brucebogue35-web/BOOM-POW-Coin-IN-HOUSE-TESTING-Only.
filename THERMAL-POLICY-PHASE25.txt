@@ -1,0 +1,10 @@
+STOMP-POW PHASE 2.5 GPU-ONLY THERMAL POLICY
+
+Normal: maximum 75% test duty-cycle intensity (endurance and ten-block tests; the single-block hardware tests stay at 50%).
+At 91.0 C: latch slowdown to 25% duty-cycle intensity.
+At 93.0 C: stop GPU work.
+Missing GPU temperature (dashboard): 25% immediately, fail-safe stop after 30 s without a valid reading. Test scripts still stop immediately.
+
+Telemetry sources: NVIDIA nvidia-smi (required) and LibreHardwareMonitor at 127.0.0.1:8085/data.json (optional, highest reading wins).
+No CPU mining or CPU temperature control is used.
+Never heat the laptop deliberately to test thresholds; use the simulated policy test.

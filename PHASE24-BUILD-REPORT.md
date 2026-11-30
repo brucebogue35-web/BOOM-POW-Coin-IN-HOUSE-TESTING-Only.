@@ -1,4 +1,4 @@
-# BOOM-POW Phase 2.4 — fixed reward schedule update
+# STOMP-POW Phase 2.4 — fixed reward schedule update
 
 **Package:** GPU-only private staging, updated fixed rewards.
 **Status:** Source/configuration update prepared; Windows hardware validation of this reward revision is still required.

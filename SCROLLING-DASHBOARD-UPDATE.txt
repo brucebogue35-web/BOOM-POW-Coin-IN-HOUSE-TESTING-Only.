@@ -1,4 +1,4 @@
-BOOM-POW DASHBOARD — VERTICAL SCROLL UPDATE
+STOMP-POW DASHBOARD — VERTICAL SCROLL UPDATE
 
 The full dashboard is now inside a vertical scroll viewport with a visible scrollbar.
 - Drag the scrollbar on the right to reach the bottom row.

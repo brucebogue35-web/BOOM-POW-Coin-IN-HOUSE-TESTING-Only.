@@ -1,4 +1,4 @@
-BOOM-POW PHASE 2.4 — LIBREHARDWAREMONITOR LOCAL SETUP
+STOMP-POW PHASE 2.4 — LIBREHARDWAREMONITOR LOCAL SETUP
 ====================================================
 
 BOOM uses this exact fixed address and does not probe any other address:

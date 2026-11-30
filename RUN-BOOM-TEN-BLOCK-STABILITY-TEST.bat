@@ -1,10 +1,10 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title BOOM-POW Phase 2.4 - Ten Block GPU Stability Test
+title STOMP-POW Phase 2.4 - Ten Block GPU Stability Test
 color 0B
 echo ================================================================
-echo BOOM-POW PHASE 2.4 - TEN-BLOCK GPU PRIVATE NETWORK TEST
+echo STOMP-POW PHASE 2.4 - TEN-BLOCK GPU PRIVATE NETWORK TEST
 echo ================================================================
 echo.
 echo Mines 10 real OpenCL GPU blocks at no more than 50%% intensity.

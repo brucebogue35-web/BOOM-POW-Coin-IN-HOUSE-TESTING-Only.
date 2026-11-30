@@ -1,4 +1,4 @@
-# BOOM-POW Phase 2.5 build report
+# STOMP-POW Phase 2.5 build report
 
 Network ID: `boom-pow-phase2.5-private-staging-reward-v1`
 Consensus version: `phase2.5-gpu-only-fixed-rewards-v1`

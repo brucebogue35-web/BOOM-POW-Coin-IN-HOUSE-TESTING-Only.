@@ -10,7 +10,7 @@ if not defined PY (
   exit /b 1
 )
 set "PYTHONPATH=%CD%\src"
-echo BOOM-POW thermal policy simulation. No mining or hardware temperature changes.
+echo STOMP-POW thermal policy simulation. No mining or hardware temperature changes.
 %PY% -m boom_thermal_policy_test
 set "RESULT=%ERRORLEVEL%"
 echo.

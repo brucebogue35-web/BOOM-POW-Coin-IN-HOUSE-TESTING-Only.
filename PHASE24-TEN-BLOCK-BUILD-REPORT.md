@@ -1,4 +1,4 @@
-# BOOM-POW Phase 2.4 — ten-block test plan for updated 85,990 rewards
+# STOMP-POW Phase 2.4 — ten-block test plan for updated 85,990 rewards
 
 This file describes the test plan after the fixed reward change. It is not a completed test report.
 

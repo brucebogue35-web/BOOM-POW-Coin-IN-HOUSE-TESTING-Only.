@@ -10,6 +10,6 @@ if not defined PY (
   exit /b 1
 )
 set "PYTHONPATH=%CD%\src"
-echo BOOM-POW Phase 2.4 GPU thermal diagnostic — no mining will start.
+echo STOMP-POW Phase 2.4 GPU thermal diagnostic — no mining will start.
 %PY% -m boom_thermal_diagnostic
 pause

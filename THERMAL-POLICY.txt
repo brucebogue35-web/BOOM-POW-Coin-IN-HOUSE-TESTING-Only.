@@ -1,4 +1,4 @@
-BOOM-POW PHASE 2.4 — GPU-ONLY THERMAL POLICY
+STOMP-POW PHASE 2.4 — GPU-ONLY THERMAL POLICY
 
 GPU temperature below 91 C: normal GPU duty-cycle setting.
 GPU temperature 91 C to 92.9 C: reduce GPU duty-cycle (cap at 50%).

@@ -11,7 +11,7 @@ if not defined PY (
 )
 set "PYTHONPATH=%CD%\src"
 echo ================================================================
-echo BOOM-POW PHASE 2.4 - GPU PRIVATE NETWORK INTEGRATION
+echo STOMP-POW PHASE 2.4 - GPU PRIVATE NETWORK INTEGRATION
 echo ================================================================
 echo This mines ONE real OpenCL GPU block at a hard 50%% cap, then
  echo propagates it across THREE isolated 127.0.0.1 nodes.

@@ -1,6 +1,13 @@
-# BOOM-POW Phase 2.5 — 85,990 BOOM fixed rewards
+# STOMP-POW Phase 2.5 — 85,990 BOOM fixed rewards
 
 This is a separate private-staging test build. It does not overwrite Phase 2.4.
+
+## NEW in v18: StompHash proof of work (read this first)
+- Mining now uses STOMP-POW's own memory-hard algorithm, **StompHash** (`docs/STOMPHASH-SPEC.md`), not SHA-256d.
+- **This is a new chain.** On first start your old `chain.json` is renamed (kept, not deleted) and mining starts again at block 1.
+- The first mining start builds a 1 GiB dataset on the GPU, which takes a few seconds. Each GPU then checks itself against the reference code before mining.
+- Starting difficulty is provisional. Run **HARDWARE LAB -> REAL OPENCL GPU BENCHMARK** and send the `estimated_hashrate_hs` value so it can be calibrated to about 14 s per block.
+- Put the project folder outside OneDrive (for example `C:\BOOM`).
 
 ## Fixed reward schedule
 - Miner: **55,000 BOOM per block**
@@ -19,7 +26,7 @@ This is a separate private-staging test build. It does not overwrite Phase 2.4.
 ## Run the complete attended sequence
 Double-click `RUN-BOOM-PHASE25-ALL-TESTS.bat`. It runs:
 1. Simulated thermal policy checks (no mining).
-2. 30-minute GPU OpenCL SHA-256d endurance workload, thermally guarded. This is a GPU load test, not block mining and not a reward test.
+2. 30-minute GPU OpenCL StompHash endurance workload (1 GiB dataset), thermally guarded. This is a GPU load test, not block mining and not a reward test.
 3. Ten actual GPU-mined blocks across three isolated loopback nodes, including signed transaction validation, duplicate/tampered rejection, restart recovery and exact reward accounting.
 
 Reports are written next to the launcher. The 30-minute report and ten-block report must both show PASS.

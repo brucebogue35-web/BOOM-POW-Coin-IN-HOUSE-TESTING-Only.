@@ -11,7 +11,7 @@ if not defined PY (
 )
 set "PYTHONPATH=%CD%\src"
 echo ================================================================
-echo BOOM-POW PHASE 2.4 - REAL GPU HARDWARE SMOKE TEST
+echo STOMP-POW PHASE 2.4 - REAL GPU HARDWARE SMOKE TEST
 echo ================================================================
 echo This performs ONE bounded OpenCL proof-of-work test block on a
  echo local in-memory private chain. It does not connect to the network.

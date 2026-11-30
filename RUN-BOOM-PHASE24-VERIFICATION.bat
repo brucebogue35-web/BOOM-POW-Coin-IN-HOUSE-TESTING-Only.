@@ -10,7 +10,7 @@ if not defined PY (
   exit /b 1
 )
 set "PYTHONPATH=%CD%\src"
-echo BOOM-POW Phase 2.4 GPU-only preflight
+echo STOMP-POW Phase 2.4 GPU-only preflight
 %PY% -m boom_phase24_verify
 set "RESULT=%ERRORLEVEL%"
 echo.

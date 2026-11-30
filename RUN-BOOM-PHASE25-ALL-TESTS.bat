@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title BOOM-POW Phase 2.5 - Full Validation Sequence
+title STOMP-POW Phase 2.5 - Full Validation Sequence
 color 0B
 set "PY="
 where py >nul 2>nul && set "PY=py -3"
@@ -9,7 +9,7 @@ if not defined PY where python >nul 2>nul && set "PY=python"
 if not defined PY (echo Python 3.10+ not found.& pause & exit /b 1)
 set "PYTHONPATH=%CD%\src"
 echo ================================================================
-echo BOOM-POW PHASE 2.5 - COMPLETE ATTENDED VALIDATION
+echo STOMP-POW PHASE 2.5 - COMPLETE ATTENDED VALIDATION
 echo ================================================================
 echo Fixed rewards: 55,000 miner + 30,990 developer = 85,990 BOOM.
 echo Thermal policy: 91 C -> 25%%; 93 C -> STOP; missing sensor -> STOP.
