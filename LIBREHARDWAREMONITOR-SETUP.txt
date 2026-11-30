@@ -1,0 +1,29 @@
+BOOM-POW PHASE 2.4 — LIBREHARDWAREMONITOR LOCAL SETUP
+====================================================
+
+BOOM uses this exact fixed address and does not probe any other address:
+  http://127.0.0.1:8085/data.json
+
+Configure LibreHardwareMonitor on the SAME PC:
+1. Start LibreHardwareMonitor. If sensor devices are missing, run it as Administrator.
+2. Open Options > Remote Web Server.
+3. Set Port to 8085.
+4. If LibreHardwareMonitor exposes a Listen IP / Bind address option, select 127.0.0.1. If it does not expose that option, leave its listener setting at the application default; BOOM itself still connects only to loopback.
+5. Enable Run and leave LibreHardwareMonitor open while BOOM is running.
+6. In the hardware tree, expand the NVIDIA GeForce GPU and ensure its Temperature sensors are enabled.
+7. Open this exact address in a browser on the same PC:
+     http://127.0.0.1:8085/data.json
+   A JSON sensor tree should appear. It must include an NVIDIA GPU temperature sensor.
+8. In BOOM Hardware Lab, click THERMAL SENSOR CHECK.
+
+IMPORTANT:
+- The BOOM client endpoint is hard-coded to 127.0.0.1:8085/data.json.
+- BOOM_LHM_URL environment overrides are intentionally ignored.
+- Do not use a LAN IP or 0.0.0.0 as the BOOM client address.
+- Do not create router port forwarding for TCP 8085.
+- LHM's web server must be running on the same Windows computer as BOOM.
+
+GPU thermal interlock:
+- Reduce GPU mining at 91°C.
+- Stop mining at 93°C; manual restart is required after cooling.
+- If GPU temperature cannot be read from LHM or NVIDIA nvidia-smi, mining remains blocked.

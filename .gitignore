@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+naughty_engine.txt
+boom-control-data*/
+boom-*-data*/
+*.token
+rpc.token
+*.keystore.json
+wallet*.json
+chain.json
+mempool.json
+.node.lock

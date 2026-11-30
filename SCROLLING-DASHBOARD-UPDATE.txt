@@ -1,0 +1,24 @@
+BOOM-POW DASHBOARD — VERTICAL SCROLL UPDATE
+
+The full dashboard is now inside a vertical scroll viewport with a visible scrollbar.
+- Drag the scrollbar on the right to reach the bottom row.
+- Use the mouse wheel over the dashboard (Windows/macOS) or wheel buttons (Linux).
+- Dashboard content resizes to the available window width; vertical content is no longer clipped.
+- Node, wallet, mining, diagnostics, peer controls and footer remain in the same dashboard.
+
+No mining, consensus, wallet, node, peer, GPU or thermal logic was intentionally changed.
+Thermal policy remains: normal through 88 C; slowdown at 91 C; shutdown at 93 C.
+Public launch remains disabled.
+
+Validation performed for this update:
+- Python compile of src/boom_control_centre.py: PASS
+- Focused regression tests: 20 PASSED
+- Full unittest discovery was attempted but timed out in the existing multiprocessing-heavy suite; it is not claimed as passing.
+- GUI visual test on the user's Windows display was not possible in this environment.
+
+Thermal integration update (2026-11-27):
+- LibreHardwareMonitor connection now probes LAN address and the machine's own IPv4 adapter addresses.
+- Hardware Lab thermal diagnostics show the responding URL and connection error details.
+- Added `LIBREHARDWAREMONITOR-SETUP.txt` with setup, bind-address explanation and security guidance.
+- Thermal thresholds are unchanged: 88 C normal, 91 C slowdown, 93 C shutdown. Missing required readings remain fail-closed.
+- Automated thermal tests: 8 passed. Combined focused regression group: 23 passed.

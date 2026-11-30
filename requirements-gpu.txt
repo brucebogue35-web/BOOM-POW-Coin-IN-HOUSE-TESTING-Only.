@@ -1,0 +1,5 @@
+# Python binding for OpenCL. Install with a 64-bit Python 3.10+ environment.
+# This does NOT install a GPU driver or vendor OpenCL ICD/runtime.
+# The matching NVIDIA/AMD/Intel graphics driver must provide that separately.
+pyopencl>=2024.1
+pillow>=10.0

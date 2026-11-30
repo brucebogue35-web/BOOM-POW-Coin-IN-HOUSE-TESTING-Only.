@@ -1,0 +1,17 @@
+BOOM-POW PHASE 2.4 — GPU-ONLY THERMAL POLICY
+
+GPU temperature below 91 C: normal GPU duty-cycle setting.
+GPU temperature 91 C to 92.9 C: reduce GPU duty-cycle (cap at 50%).
+GPU temperature at or above 93 C: stop mining and require manual restart after cooling.
+Missing, stale or invalid GPU temperature telemetry: block mining or stop an active mining job.
+
+The thermal interlock reads the discrete NVIDIA GPU core temperature only. Intel
+integrated graphics and hotspot/memory/VRM sensors are not accepted as GPU core temperature.
+
+
+CONTROLLED POLICY TEST
+Run CHECK-BOOM-THERMAL-POLICY.bat to simulate the actual latched policy logic
+without starting a miner or heating the GPU. Expected sequence: normal below
+91 C; slowdown at 91 C and retained for the remainder of that mining run;
+shutdown at 93 C and remains shut down until the user manually restarts after
+cooling. Missing/invalid readings fail closed.
